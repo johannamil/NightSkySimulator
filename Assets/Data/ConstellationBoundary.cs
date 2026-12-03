@@ -2,7 +2,7 @@ using UnityEngine;
 using System;
   [Serializable]
 
-public class ConstellationBoundary : MonoBehaviour
+public class ConstellationBoundary
 {
     public float raLower;
     public float raUpper;

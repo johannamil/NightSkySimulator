@@ -10,9 +10,4 @@ public class Infopanel : MonoBehaviour
         infopanel.SetActive(false);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }

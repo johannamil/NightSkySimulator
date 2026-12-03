@@ -26,10 +26,13 @@ public class StarClick : MonoBehaviour
             {
                 datafields.GetFields(dataobject.starData);
             }
-            else{ Debug.Log("null"); }
+            else
+            {
+                Debug.Log("null");
+            }
 
         }
-
+       
     }
 
     public bool Clicked()
@@ -44,7 +47,9 @@ public class StarClick : MonoBehaviour
             }
             else
             {
+                infopanel.SetActive(false);
                 return false;
+              
             }
 
         }

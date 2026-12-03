@@ -9,7 +9,12 @@ public class ConstellationReader : MonoBehaviour
 
     void Start()
     {
-    romanfile = Resources.Load<TextAsset>("Roman_1987_constellation_boundaries");
+        romanfile = Resources.Load<TextAsset>("Roman_1987_constellation_boundaries");
+       if (romanfile == null)
+        {
+            Debug.Log("no constellation file found");
+        }
+        Debug.Log(romanfile);
         constellationfile = romanfile.text;
         ReadConstellations(constellationfile);
         

@@ -19,7 +19,7 @@ public class StarGenerator : MonoBehaviour
         // asiigns the star data to the star object
 
         //checks the data retrieval works:
-        Debug.Log("Added star: " + star.name + "spectral type: " + star.spectralType);
+        //Debug.Log("Added star: " + star.name + "spectral type: " + star.spectralType);
         // testing the case switch statement for identifying different spectral types
         renderer = newstar.GetComponent<Renderer>();
         material = renderer.material;

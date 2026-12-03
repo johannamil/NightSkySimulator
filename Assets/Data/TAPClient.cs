@@ -31,7 +31,7 @@ public class TAPClient : MonoBehaviour
         }
         else
         {
-            Debug.Log(request.downloadHandler.text);
+            //Debug.Log(request.downloadHandler.text);
             string datafile = request.downloadHandler.text;
             datareader.ReadStarData(datafile);
 
