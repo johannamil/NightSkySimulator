@@ -18,10 +18,10 @@ public class TAPClient : MonoBehaviour
     {
         string query = "SELECT TOP 100 MAIN_ID, RA, DEC, sp_type " + "FROM BASIC " + "WHERE plx_value > 0 " + "AND otype = 'star..' " + "ORDER BY plx_value DESC";
         //this is the query itself for 100 stars closest to us, returns the name, right ascension, and declination
-       string webaddress =
-    "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=csv&query="
-    + UnityWebRequest.EscapeURL(query);
+        
+        string webaddress = "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=csv&query=" + UnityWebRequest.EscapeURL(query);
         UnityWebRequest request = UnityWebRequest.Get(webaddress);
+        request.timeout = 10;
         yield return request.SendWebRequest();
 
         if (request.result != UnityWebRequest.Result.Success)
@@ -31,8 +31,9 @@ public class TAPClient : MonoBehaviour
         }
         else
         {
-            //Debug.Log(request.downloadHandler.text);
+            Debug.Log("webrequest success!");
             string datafile = request.downloadHandler.text;
+            Debug.Log(datafile);
             datareader.ReadStarData(datafile);
 
             if (datareader == null)

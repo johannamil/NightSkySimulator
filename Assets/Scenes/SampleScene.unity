@@ -1069,7 +1069,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5bdec52eeaeb46a6a361896c285825b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StarClick
-  camera: {fileID: 330585545}
+  maincamera: {fileID: 330585545}
   infopanel: {fileID: 460046464}
   clickedstar: {fileID: 5144736639778539264, guid: d5979047724394a21868fcb0c0174eb7, type: 3}
   datafields: {fileID: 1173886635}
@@ -1619,7 +1619,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7c8c9e45033ba463f8a31fe16a9d0416, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  camera: {fileID: 330585545}
+  maincamera: {fileID: 330585545}
 --- !u!114 &1199343171
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1632,7 +1632,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5bdec52eeaeb46a6a361896c285825b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StarClick
-  camera: {fileID: 330585545}
+  maincamera: {fileID: 330585545}
   infopanel: {fileID: 460046464}
   clickedstar: {fileID: 5144736639778539264, guid: d5979047724394a21868fcb0c0174eb7, type: 3}
   datafields: {fileID: 1173886635}
@@ -1676,7 +1676,7 @@ MonoBehaviour:
     magnitude: 0
     constellation: 
     spectralType: 
-  renderer: {fileID: 0}
+  starrenderer: {fileID: 0}
   material: {fileID: 0}
 --- !u!4 &1472707741
 Transform:
@@ -2575,7 +2575,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2120627457}
   - component: {fileID: 2120627456}
-  - component: {fileID: 2120627455}
   - component: {fileID: 2120627454}
   m_Layer: 0
   m_Name: ConstellationScripts
@@ -2596,22 +2595,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 477cdf23b1410406880bd586400137da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ConstellationCalculator
---- !u!114 &2120627455
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2120627453}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8457c93e8114b40d3ac4592079d14191, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ConstellationBoundary
-  raLower: 0
-  raUpper: 0
-  decConst: 0
-  nameConst: 
 --- !u!114 &2120627456
 MonoBehaviour:
   m_ObjectHideFlags: 0

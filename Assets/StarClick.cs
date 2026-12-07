@@ -4,7 +4,7 @@ public class StarClick : MonoBehaviour
 {
     private Ray ray;
     private RaycastHit click;
-    public Camera camera;
+    public Camera maincamera;
     public GameObject infopanel;
     public GameObject clickedstar;
     public InfoPanelFields datafields;
@@ -40,7 +40,7 @@ public class StarClick : MonoBehaviour
         if (Input.GetMouseButtonDown(0))
         {
 
-            ray = camera.ScreenPointToRay(Input.mousePosition);
+            ray = maincamera.ScreenPointToRay(Input.mousePosition);
             if (Physics.Raycast(ray, out click, Mathf.Infinity))
             {
                 return true;

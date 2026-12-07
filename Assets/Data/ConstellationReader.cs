@@ -14,7 +14,7 @@ public class ConstellationReader : MonoBehaviour
         {
             Debug.Log("no constellation file found");
         }
-        Debug.Log(romanfile);
+        //Debug.Log(romanfile);
         constellationfile = romanfile.text;
         ReadConstellations(constellationfile);
         
@@ -30,14 +30,14 @@ public class ConstellationReader : MonoBehaviour
                 continue;
             //so the program doesn't count spaces
             string[] values = lines[i].Split(',');
-            Debug.Log("constellation lines: " + lines.Length);
-            Debug.Log("const values: " + values.Length);
+            //Debug.Log("constellation lines: " + lines.Length);
+            //Debug.Log("const values: " + values.Length);
             ConstellationBoundary constellation = new ConstellationBoundary();
             constellation.raLower = float.Parse(values[0]);
             constellation.raUpper = float.Parse(values[1]);
             constellation.decConst = float.Parse(values[2]);
             constellation.nameConst = values[3];
-            Debug.Log(constellation.nameConst);
+            //Debug.Log(constellation.nameConst);
         }
     }
 

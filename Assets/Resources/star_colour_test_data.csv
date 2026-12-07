@@ -1,0 +1,10 @@
+MAIN_ID,RA,DEC,sp_type
+Test_O,10,20,O5V
+Test_B,20,20,B2V
+Test_A,30,20,A0V
+Test_F,40,20,F5V
+Test_G,50,20,G2V
+Test_K,60,20,K3V
+Test_M,70,20,M5V
+Test_L,80,20,L2
+Test_T,90,20,T5
